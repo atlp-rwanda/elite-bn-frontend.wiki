@@ -1,14 +1,12 @@
-## Description
-
-  
-
-
 ## Vision
+
 
 Make company global travel and accommodation easy and convenient for the strong workforce of savvy members of staff, by leveraging the modern web.
 
 
+
 ## What we’re trying to do
+
 
 Let’s face it: With the advent of technology, the world is now a “global village”. 
 No matter what happens to “traditional travel means”, there’s nothing to stop the people from traversing their countries, continents, and the world for work and or pleasure.
