@@ -1,1 +1,1 @@
-team Elite &copy;2021.
+Team Elite &copy;2021.
