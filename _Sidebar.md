@@ -1,0 +1,6 @@
+- [[Home]]
+  - [[Welcome]]
+  - [[Description]]
+- [[Setting up and running the application 🔧]]
+- [[How to get access to the Docker Container/Image]]
+- [[Dependencies ⚙︎]]
