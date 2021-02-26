@@ -15,3 +15,6 @@
   
 
 - to start the image run `docker run -it -p 8080:80 --name barefootnginxapp elite-barefoot/frontend`
+
+
+- For more information you can reach out to ` @pextech or NIRoberto`
